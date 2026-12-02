@@ -168,6 +168,31 @@ h2 {
   -webkit-transition: opacity .2s ease-in-out;
 }
 
+.research-projects td,
+.research-projects p,
+.research-projects a,
+.research-projects strong {
+  font-size: 16px;
+  line-height: 1.45;
+}
+
+.research-projects .papertitle {
+  font-size: 18px;
+}
+
+.research-projects .one {
+  width: clamp(140px, 36vw, 210px);
+  height: auto;
+}
+
+.research-projects .one img,
+.research-projects .one video {
+  display: block;
+  height: auto;
+  max-height: 210px;
+  object-fit: contain;
+}
+
 span.highlight {
   background-color: #ffffd0;
 }
